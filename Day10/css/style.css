@@ -12,10 +12,4 @@ body{
 
 .homepage{
   font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 0 16px;
-
-    h1 { text-align: center; }
-    ul { list-style: none; padding: 0; }
-    li { margin: 12px 0; }
-    a { display: block; padding: 14px; background: #f2f2f2; border-radius: 8px; text-decoration: none; color: #111; }
-    a:hover { background: #ddd; }
 }
