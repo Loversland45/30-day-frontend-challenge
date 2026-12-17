@@ -1,13 +1,60 @@
 body{
-  background-color: #f4f7fb;
-  font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 0 16px; 
+  background-color: lightslategray;
+  font-family: Arial, sans-serif; 
+  max-width: 600px; 
+  margin: 40px auto; 
+  padding: 0 16px; 
 }
-    h1 { text-align: center; }
-    ul { list-style: none; padding: 0; }
-    li { margin: 12px 0; }
-    a { display: block; padding: 14px; background: #f2f2f2; border-radius: 8px; text-decoration: none; color: #111; }
-    a:hover { background: #ddd; }
 
-.goals {
-  background-color: blue; 
+h1{
+  color:floralwhite;
+  text-align: center;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; 
 }
+
+.card {
+   background: whitesmoke; 
+   padding: 10px; 
+   border-radius: 8px; 
+}
+
+#main-title {font-size: 40px;}
+
+figcaption{color: navajowhite;}
+
+p{color: floralwhite;}
+
+ul{color:floralwhite;}
+
+ol{color:floralwhite;}
+
+.footer{color:navajowhite;}
+
+.tabledata{color:floralwhite;}
+
+.submit{color:floralwhite;}
+
+li {margin: 12px 0;}
+
+h2, h3 {
+   color: floralwhite; 
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; 
+}
+
+nav a {
+   display: block;
+   margin: 25px auto; 
+}
+
+a {
+  display: block; 
+  padding: 14px; 
+  background: navajowhite; 
+  border-radius: 8px; 
+  text-decoration: none; 
+  color: #111; 
+  margin: 25px auto;}
+
+a:hover {background: gray;}
+
+
