@@ -1,0 +1,20 @@
+=/* Step 2: three rules for the same heading (copy from the code below the guide) */
+h1 { color: floralwhite; }       /* score: ? */
+.heading { color:blueviolet; }  /* score: ? */
+#title { color: skyblue; }    /* score: ? */
+
+/* Step 4: two .heading rules with different colors */
+.heading { color: navajowhite; }
+.heading { color: aliceblue; }
+
+/* Step 6: !important test (delete after) */
+.heading { color: purple !important; }
+
+/* Step 7: body color + font-family, then border */
+body { color: pink; font-family: Georgia, 'Times New Roman', Times, serif; }
+
+/* Then add the border, check it, and note what you see */
+body { border: 8px; } 
+
+/* Step 9: specificity scores of five of your selectors */
+   
