@@ -1,0 +1,32 @@
+*{box-sizing: border-box;}
+
+.card{
+  width: 320px;
+  margin: 40px auto;
+  padding: 24px;
+  border: 1px solid #c5d0e3;
+  border-radius: 12px;
+  background-color: white;
+}
+
+.card img{
+  display: block;
+  max-width: 100%;
+  border-radius: 50%;
+  margin: 0 auto;
+}
+
+.card figure{
+  margin: 0;
+    }
+
+.card a {
+ padding: 12px;
+ display: block;
+ background-color: navajowhite;
+ margin-top: 16px;
+}
+
+.card a.hidden {
+display: none;
+}
